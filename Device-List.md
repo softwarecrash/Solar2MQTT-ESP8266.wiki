@@ -7,6 +7,10 @@ here a List with tested / reported devices that work
 - [x] Isolar SMH 3KW
 - [x] Isolar SMR II 3-5.5K
 
+**Y&H**
+- [x] VM-3500W
+- [x] VM PLUS-3.5KW-M100A
+- [x] 2400W Solar Hybrid Inverter
 
 **Other**
 
