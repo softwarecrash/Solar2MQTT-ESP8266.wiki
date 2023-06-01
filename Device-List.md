@@ -12,6 +12,9 @@ here a List with tested / reported devices that work
 - [x] VM PLUS-3.5KW-M100A
 - [x] 2400W Solar Hybrid Inverter
 
+**PowMr**
+-  [X] POW-HVM3.6M
+
 **Other**
 
 - EASUN IGRID SV II 5 KW with firmware mod https://github.com/BMBIT-oss/Solar2MQTT_P18
