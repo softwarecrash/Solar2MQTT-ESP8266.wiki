@@ -15,6 +15,12 @@ here a List with tested / reported devices that work
 **PowMr**
 -  [X] POW-HVM3.6M
 
+**PowLand**
+-  [X] SMV III 3kW
+
+**MasterPower**
+-  [X] UM-V3 3kW 24V
+
 **Other**
 
 - EASUN IGRID SV II 5 KW with firmware mod https://github.com/BMBIT-oss/Solar2MQTT_P18
