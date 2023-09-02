@@ -1,4 +1,4 @@
-# List of avaible Data
+# List of avaible Data deepens on the inverter type
 | Datapoint | Unit | Description |
 |-----------|------|--------------|
 | AC_in_Voltage | V | |
