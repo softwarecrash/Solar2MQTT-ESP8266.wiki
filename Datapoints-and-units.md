@@ -31,7 +31,6 @@
 | Protocol_ID | Str |   |
 | Inverter_Operation_Mode | Str |   |
 | Device_Model | Str |   |
-
 | PV_generation_day | Wh  |   |
 | PV_generation_month | Wh |   |
 | PV_generation_year | Wh |   |
