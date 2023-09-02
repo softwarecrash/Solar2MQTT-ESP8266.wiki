@@ -17,8 +17,8 @@
 | PV_Input_Voltage | V |
 | Battery_SCC_Volt | V |
 | Battery_Discharge_Current | A |
-| Status_Flag | BIN |
-| Battery_voltage_offset_fans_on | BIN |
+| Status_Flag | bool |
+| Battery_voltage_offset_fans_on | Bool |  |
 | EEPROM_Version | BIN |
 | PV_Charging_Power | W |
 | Device_Status | String |
