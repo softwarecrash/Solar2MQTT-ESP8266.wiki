@@ -35,7 +35,6 @@
 | PV_generation_month | Wh |   |
 | PV_generation_year | Wh |   |
 | PV_generation_sum | Wh |   |
-| PV_total_Generated_energy | Wh |   |
 | Warning_Code | Str |   |
 | Fault_code | Str |   |
 
