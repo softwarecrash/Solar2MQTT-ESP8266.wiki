@@ -21,12 +21,12 @@
 | Battery_Discharge_Current | A |
 | Status_Flag | bool |
 | Battery_voltage_offset_fans_on | Bool |  |
-| EEPROM_Version | String |
+| EEPROM_Version | Str |
 | PV_Charging_Power | W |
 | PV2_Charging_Power| W |
 | Device_Status | Str |
 | Solar_feed_to_Grid_status | Str |
-| Country | String |
+| Country | Str |
 | Solar_feed_to_grid_power | Str |
 | Protocol_ID | Str |   |
 | Inverter_Operation_Mode | Str |   |
