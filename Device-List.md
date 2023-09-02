@@ -1,5 +1,7 @@
 here a List with tested / reported devices that work
 
+Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT/issues/new?assignees=&labels=working+device&projects=&template=working_device.yaml&title=New+working+device)
+
 **EASUN**
 - [x] EASUN ISolar SMV 3KW 24V Plus (PI30 HS MS MSX)
 
