@@ -33,7 +33,7 @@
 | Device_Model | String |   |
 | PV_total_Generated_energy | Wh |   |
 | PV_generation_day | Wh  |   |
-| PV_generation_month | Wh  |   |
+| PV_generation_month | Wh |   |
 | PV_generation_year | Wh |   |
 | PV_generation_sum | Wh |   |
 
