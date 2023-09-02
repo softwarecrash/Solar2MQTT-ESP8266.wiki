@@ -19,7 +19,7 @@
 | Battery_Discharge_Current | A |
 | Status_Flag | bool |
 | Battery_voltage_offset_fans_on | Bool |  |
-| EEPROM_Version | BIN |
+| EEPROM_Version | String |
 | PV_Charging_Power | W |
 | Device_Status | String |
 | Solar_feed_to_Grid_status | String |
