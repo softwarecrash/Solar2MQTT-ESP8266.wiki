@@ -23,5 +23,5 @@
 | PV_Charging_Power | W |
 | Device_Status | String |
 | Solar_feed_to_Grid_status | String |
-| Country | BIN |
-| Solar_feed_to_grid_power | BIN |
+| Country | String |
+| Solar_feed_to_grid_power | String |
