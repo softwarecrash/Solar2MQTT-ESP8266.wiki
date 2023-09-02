@@ -31,11 +31,12 @@
 | Protocol_ID | Str |   |
 | Inverter_Operation_Mode | Str |   |
 | Device_Model | Str |   |
-| PV_total_Generated_energy | Wh |   |
+
 | PV_generation_day | Wh  |   |
 | PV_generation_month | Wh |   |
 | PV_generation_year | Wh |   |
 | PV_generation_sum | Wh |   |
+| PV_total_Generated_energy | Wh |   |
 | Warning_Code | Str |   |
 | Fault_code | Str |   |
 
