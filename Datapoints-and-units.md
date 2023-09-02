@@ -24,21 +24,20 @@
 | EEPROM_Version | String |
 | PV_Charging_Power | W |
 | PV2_Charging_Power| W |
-| Device_Status | String |
-| Solar_feed_to_Grid_status | String |
+| Device_Status | Str |
+| Solar_feed_to_Grid_status | Str |
 | Country | String |
-| Solar_feed_to_grid_power | String |
-| Protocol_ID | String |   |
-| Inverter_Operation_Mode | String |   |
-| Device_Model | String |   |
+| Solar_feed_to_grid_power | Str |
+| Protocol_ID | Str |   |
+| Inverter_Operation_Mode | Str |   |
+| Device_Model | Str |   |
 | PV_total_Generated_energy | Wh |   |
 | PV_generation_day | Wh  |   |
 | PV_generation_month | Wh |   |
 | PV_generation_year | Wh |   |
 | PV_generation_sum | Wh |   |
-
-| Warning_Code |   |   |
-| Fault_code |   |   |
+| Warning_Code | Str |   |
+| Fault_code | Str |   |
 
     "Time_until_absorb_charge",
     "Time_until_float_charge",
