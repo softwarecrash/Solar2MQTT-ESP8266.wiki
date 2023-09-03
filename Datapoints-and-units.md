@@ -35,6 +35,10 @@
 | PV_generation_month | Wh |   |
 | PV_generation_year | Wh |   |
 | PV_generation_sum | Wh |   |
+| AC_in_generation_day | Wh |   |
+| AC_in_generation_month | Wh |   |
+| AC_in_generation_year | Wh |   |
+| AC_in_generation_sum | Wh |   |
 | Warning_Code | Str |   |
 | Fault_code | Str |   |
 
