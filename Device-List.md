@@ -26,7 +26,3 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **EDECOA**
 - [x] EM-161A
-
-**Other**
-
-- EASUN IGRID SV II 5 KW with firmware mod https://github.com/BMBIT-oss/Solar2MQTT_P18
