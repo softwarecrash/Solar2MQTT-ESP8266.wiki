@@ -15,13 +15,17 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] 2400W Solar Hybrid Inverter
 
 **PowMr**
--  [X] POW-HVM3.6M
+- [X] POW-HVM3.6M
+- [x] POW-HVM 1.5H-12V
 
 **PowLand**
--  [X] SMV III 3kW
+- [X] SMV III 3kW
 
 **MasterPower**
--  [X] UM-V3 3kW 24V
+- [X] UM-V3 3kW 24V
+
+**EDECOA**
+- [x] EM-161A
 
 **Other**
 
