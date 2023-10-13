@@ -67,4 +67,4 @@ The integration of Solar2MQTT in HomeAssistant has changed fundamentally. SoftWa
 
 If there no data in the dashboard, reboot system!!!
 
-thanks to @Jarnsen for the work!!!
+thanks to [@Jarnsen](https://github.com/Jarnsen) for the work!
