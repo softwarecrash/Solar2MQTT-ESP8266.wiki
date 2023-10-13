@@ -65,3 +65,6 @@ The integration of Solar2MQTT in HomeAssistant has changed fundamentally. SoftWa
 ![268757579-7fa2a8a2-6d35-4cad-8161-1ed296bc6e01](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/fdaa36ac-e203-4924-8ddf-c2ea179fd312)
 ![268757599-82cc15e4-8b67-4901-9000-011e5e33b012](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/fd4db9bb-3fe1-49e5-9e29-eecfe728091c)
 
+If there no data in the dashboard, reboot system!!!
+
+thanks to @Jarnsen for the work!!!
