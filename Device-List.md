@@ -22,7 +22,8 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [X] SMV III 3kW
 
 **MasterPower**
-- [X] UM-V3 3kW 24V
+- [X] Omega UM-V3 3kW 24V
+- [X] Omega UM-v4 3,6KW 24V
 
 **EDECOA**
 - [x] EM-161A
