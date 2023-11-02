@@ -5,8 +5,8 @@ The integration of Solar2MQTT in HomeAssistant has changed fundamentally. SoftWa
 
 **1. MQTT broker installed in HomeAssistant**
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=44vWgvT_wQc" target="_blank">
- <img src="http://img.youtube.com/vi/44vWgvT_wQc/0.jpg" alt="Watch the video" />
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=7u8hPLdXeso" target="_blank">
+ <img src="http://img.youtube.com/vi/7u8hPLdXeso/0.jpg" alt="Watch the video" />
 </a>
 
 
