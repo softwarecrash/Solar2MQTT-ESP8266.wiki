@@ -17,6 +17,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **PowMr**
 - [X] POW-HVM3.6M
 - [x] POW-HVM1.5H-12V
+- [x] POW-HVM6.2M-48V-N
 
 **PowLand**
 - [X] SMV III 3kW
