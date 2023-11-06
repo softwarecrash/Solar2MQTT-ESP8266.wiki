@@ -4,6 +4,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **EASUN**
 - [x] EASUN ISolar SMV 3KW 24V Plus (PI30 HS MS MSX)
+- [x] EASUN IGrid SV IV 5.6KW
 
 **Isolar**
 - [x] Isolar SMH 3KW
