@@ -32,3 +32,6 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **EDECOA**
 - [x] EM-161A
+
+**STECA**
+- [x] 48/5000 PLI
