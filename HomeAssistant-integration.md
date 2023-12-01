@@ -10,15 +10,16 @@ The integration of Solar2MQTT in HomeAssistant has changed fundamentally. SoftWa
 </a>
 
 
-**2. Victon2MQTT must be installed and configured.**
+**2. Solar2MQTT must be installed and MQTT configured.**
 
-![268757065-3e64a4b7-74dc-4ff0-b835-d271351c3f61](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/2ce4fc5d-f0b0-4305-85f5-56e07068d1c2)
-
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/5ab012f5-f492-4c4e-af9f-31ad1d70b6d8)
 
 
 **3. There must be data in the WebUI.**
 
-![268757125-3b1c7c6c-72dd-4b83-9cce-ec6430364eaa](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/02e94056-5acb-4299-ba11-fae16a309d88)
+
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/e29a9808-b203-48ab-987a-08353fc59809)
+
 
 
 
@@ -29,15 +30,25 @@ The integration of Solar2MQTT in HomeAssistant has changed fundamentally. SoftWa
 **1. Check whether data is available in the WebUI!!**
 
 
-![268757189-ed410dfa-9396-4aff-9d81-096cc360031f](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/56eeaa56-af99-49e8-83dd-f48b38f333da)
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/c789eeaf-ce74-4ee9-8445-78ce7ed1d70c)
 
 
 
-**2. Go to the address bar of the browser in WebUI and enter http://WebUI-IP/set?ha**
+**2. Go to Settings**
 
 
-![268757357-5378d5df-1fe3-4ecb-a1ce-6b3bc4e84a7c](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/753800af-7c39-4f0d-ac7e-c82d4c5e1d57)
-![268761336-2eb41c60-0d3c-42e8-ab39-04da0a13cf74](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/f1587d04-ed73-45e3-a747-931b25b4e9b6)
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/cd29daa6-cf3a-48a3-a871-f452f3382f9a)
+
+**3. Go to Configure and click HA Discovery on**
+
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/3dfb34f1-1ba1-47e5-8564-34471bea3f2c)
+
+
+**4. Click Save settings, the ESP will do a reboot**
+
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/d18b0abd-721b-4a93-ab7b-55bbaf254e4b)
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/72fa6812-21ff-4800-8757-57f095b33fb3)
+
 
 
 
@@ -47,24 +58,25 @@ The integration of Solar2MQTT in HomeAssistant has changed fundamentally. SoftWa
 
 **1. As a device in MQTT list**
 
-![268757485-0469b123-a505-4977-8b05-1776b8dac098](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/788f521f-1ffd-4544-b3bd-a4d003d4c5d9)
+![4](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/0469b123-a505-4977-8b05-1776b8dac098)
 
 
 
 **2. The device itself**
 
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/fdb01b83-3373-4861-a6b6-b0890a15d4b3)
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/4be9e998-352a-46fc-a380-d19f8d836764)
 
-![268760815-88496533-d174-4019-9d51-46eaeae3c4ac](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/af7ea262-f585-48a6-a2a1-1219e5a6b45a)
-![268761388-b08f7b05-d241-4c03-9ea3-d880d962d575](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/80cced29-6207-4ace-b5d9-f00b847480e4)
+
 
 
 
 **3. In the dashboard**
 
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/c0322e9b-1f2e-4eeb-b82d-535642d53d72)
+![image](https://github.com/Jarnsen/Solar2MQTT-Home-Assistant/assets/15807572/bcff0937-ddb3-4f6e-bb52-e20c20b0aa8c)
 
-![268757579-7fa2a8a2-6d35-4cad-8161-1ed296bc6e01](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/fdaa36ac-e203-4924-8ddf-c2ea179fd312)
-![268757599-82cc15e4-8b67-4901-9000-011e5e33b012](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/fd4db9bb-3fe1-49e5-9e29-eecfe728091c)
 
-If there no data in the dashboard, reboot system!!!
+# If there no data in the dashboard, reboot Home Assistant!
 
-thanks to [@Jarnsen](https://github.com/Jarnsen) for the work!
+thanks to @Jarnsen for the work!
