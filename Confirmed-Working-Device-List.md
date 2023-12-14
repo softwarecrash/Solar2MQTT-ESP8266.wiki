@@ -36,3 +36,6 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **STECA**
 - [x] 48/5000 PLI
+
+**Breckner*
+- [x] BK77729
