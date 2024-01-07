@@ -39,3 +39,6 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **Breckner**
 - [x] BK77729
+
+**Effekta**
+- [x] AX M1 3000W 48V
