@@ -10,6 +10,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Isolar**
 - [x] Isolar SMH 3KW
 - [x] Isolar SMR II 3-5.5K
+- [x] Isolar SMH3K
 
 **Y&H**
 - [x] VM-3500W
@@ -26,6 +27,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **PowLand**
 - [X] SMV III 3kW
+- [x] SMH 3K
 
 **MasterPower**
 - [X] Omega UM-V3 3kW 24V
