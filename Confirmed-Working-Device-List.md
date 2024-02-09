@@ -15,6 +15,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Y&H**
 - [x] VM-3500W
 - [x] VM PLUS-3.5KW-M100A
+- [x] VM PLUS-5.5KW-WIFI-M100A
 - [x] 2400W Solar Hybrid Inverter
 
 **PowMr**
