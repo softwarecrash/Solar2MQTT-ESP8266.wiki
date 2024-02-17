@@ -21,3 +21,5 @@ The following two commands can be tried if your inverter uses the P18 protocol:
 | ^P004T  | Query current time |
 
 The response to the commands is not shown in WebSerial. It can be viewed within the [MQTT Explorer](https://mqtt-explorer.com/). The description for this can be found in the Solar2MQTT-Wiki in the chapter "Set Parameters".
+
+Written by ESP64
