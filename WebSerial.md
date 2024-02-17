@@ -5,17 +5,11 @@ In addition, WebSerial issues a message each time Solar2MQTT has received data f
 
 Warning: Commands are not checked by Solar2MQTT. Incorrect commands can damage the inverter and whatsoever. Command lists can be found here: <https://github.com/softwarecrash/Solar2MQTT/tree/master/Protocol>    
 
- WebSerial publishes the response from the inverter in the MQTT broker at the following address:
-
-`HAS2ML1/DeviceControl/Set_Command_answer` 
-
-where "HAS2ML1" again has to be replaced with your MQTT topic.
-
-## CALL WebSerial
+## Call WebSerial
 
 ![Aspose Words b10c2ea8-6b76-442b-ba9f-8fb48c37d40a 001](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/106c27f8-ee98-49ba-9476-584aae901283)
 
-## FUNCTION
+## Function
 
 ![Aspose Words b10c2ea8-6b76-442b-ba9f-8fb48c37d40a 002](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/ce9298b7-24c6-4381-9c7f-0dbcd12ff02c)
 
