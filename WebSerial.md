@@ -19,14 +19,6 @@ where "HAS2ML1" again has to be replaced with your MQTT topic.
 
 ![Aspose Words b10c2ea8-6b76-442b-ba9f-8fb48c37d40a 002](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/ce9298b7-24c6-4381-9c7f-0dbcd12ff02c)
 
-| Button                                                         | Explanation                       |
-|:--------------------------------------------------------------:|:--------------------------------- |
-|  
-! https://github.com/softwarecrash/Solar2MQTT/assets/44615614/6edafcfb-0755-4317-8a82-602a437ac8e2 | Show time marks in the log ON/OFF |
-| https://github.com/softwarecrash/Solar2MQTT/assets/44615614/42767875-22c8-4e03-a882-5120a2042a7f | Stop scrolling ON/OFF             |
-| https://github.com/softwarecrash/Solar2MQTT/assets/44615614/5288c3a0-6ff3-453d-bb18-ca7f506701e2 | Clear display                     |
-| https://github.com/softwarecrash/Solar2MQTT/assets/44615614/deda7d7b-4db0-477a-aed5-10f1eab814bf | Send command                      |
-
 The following two commands can be tried if your inverter uses the P18 protocol:
 
 | Command | Function           |
