@@ -46,3 +46,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **Effekta**
 - [x] AX M1 3000W 48V
+
+**MPP SOLAR**
+- [x] hybrid V 4kw
+- [x] hybrid V2 5kw
