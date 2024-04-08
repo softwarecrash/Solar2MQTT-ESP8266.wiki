@@ -58,5 +58,5 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] hybrid V 4kw
 - [x] hybrid V2 5kw
 
-**Phonos**
+**Phocos**
 - [x] Phocos Anygrid PSW-H 5 kW
