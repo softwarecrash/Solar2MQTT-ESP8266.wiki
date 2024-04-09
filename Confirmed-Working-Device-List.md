@@ -8,6 +8,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] EASUN/REVO VM II (with limitations, sometimes only functional with external power supply) 
 - [x] EASUN IGrid SV II 5K
 
+**ANERN**
+- [x] MPPT Solar Inverter EVO Series 2000VA 3200VA
+
 **Isolar**
 - [x] Isolar SMH 3KW
 - [x] Isolar SMR II 3-5.5K
