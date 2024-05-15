@@ -44,6 +44,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [X] Omega UM-V3 3kW 24V
 - [X] Omega UM-v4 3,6KW 24V
 - [x] Hybrid UM-V3 5000 W 48V
+- [x] MF-OME-UM5KV4
 
 **EDECOA**
 - [x] EM-161A
