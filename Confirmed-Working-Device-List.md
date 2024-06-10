@@ -4,6 +4,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **EASUN**
 - [x] EASUN ISolar SMV 3KW 24V Plus (PI30 HS MS MSX)
+- [x] EASUN ISolar SMH II 3KW
 - [x] EASUN IGrid SV IV 5.6KW
 - [x] EASUN/REVO VM II (with limitations, sometimes only functional with external power supply) 
 - [x] EASUN IGrid SV II 5K
@@ -49,6 +50,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **EDECOA**
 - [x] EM-161A
 - [x] EM-304A
+- [x] EM-402A (4.2KVA 24V)
 
 **STECA**
 - [x] 48/5000 PLI
