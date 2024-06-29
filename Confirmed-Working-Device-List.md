@@ -5,9 +5,11 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **EASUN**
 - [x] EASUN ISolar SMV 3KW 24V Plus (PI30 HS MS MSX)
 - [x] EASUN ISolar SMH II 3KW
+- [x] EASUN ISolar SMH II 4,2kw
 - [x] EASUN IGrid SV IV 5.6KW
 - [x] EASUN/REVO VM II (with limitations, sometimes only functional with external power supply) 
 - [x] EASUN IGrid SV II 5K
+
 
 **ANERN**
 - [x] MPPT Solar Inverter EVO Series 2000VA 3200VA
