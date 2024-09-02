@@ -31,6 +31,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] VM PLUS-5.5KW-WIFI-M100A
 - [x] 2400W Solar Hybrid Inverter
 - [x] MPS-VIII ECO 6.2K
+- [x] NML-2000VA-M-12V
 
 **PowMr**
 - [X] POW-HVM3.6M
