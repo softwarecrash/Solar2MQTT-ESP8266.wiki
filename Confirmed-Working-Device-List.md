@@ -10,6 +10,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] EASUN IGrid SV IV 5.6KW
 - [x] EASUN/REVO VM II (with limitations, sometimes only functional with external power supply) 
 - [x] EASUN IGrid SV II 5K
+- [x] EASUN SMH-II-2.2KW-12V-WIFI
 
 
 **ANERN**
@@ -74,3 +75,6 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **Phocos**
 - [x] Phocos Anygrid PSW-H 5 kW
+
+**ECGSOLAX**
+- [x] MIN-4.2K
