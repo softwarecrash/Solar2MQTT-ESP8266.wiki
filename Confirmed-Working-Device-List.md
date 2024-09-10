@@ -37,6 +37,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **PowMr**
 - [X] POW-HVM3.6M
 - [x] POW-HVM1.5H-12V
+- [x] POW-HVM3.2H-24V
 - [x] POW-HVM6.2M-48V
 - [x] POW-HVM6.2M-48V-N
 - [x] POW-HVM6.2K-PRO
@@ -78,3 +79,6 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **ECGSOLAX**
 - [x] MIN-4.2K
+
+**Fronus**
+- [x] PV-3200 Infineon Reborn
