@@ -16,6 +16,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **ANERN**
 - [x] MPPT Solar Inverter EVO Series 2000VA 3200VA
 
+**Axioma**
+- [x] ispwm 5000 Hybrid Solar Inverter
+
 **Isolar**
 - [x] Isolar SMH 3KW
 - [x] Isolar SMR II 3-5.5K
@@ -36,12 +39,14 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **PowMr**
 - [X] POW-HVM3.6M
+- [x] POW-HVM3.2H-24V-N
 - [x] POW-HVM1.5H-12V
 - [x] POW-HVM3.2H-24V
 - [x] POW-HVM6.2M-48V
 - [x] POW-HVM6.2M-48V-N
 - [x] POW-HVM6.2K-PRO
 - [x] SM-3200-24
+
 
 
 **PowLand**
@@ -79,6 +84,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **ECGSOLAX**
 - [x] MIN-4.2K
+- [x] 6.2KW Hybrid Solar Inverter
 
 **Fronus**
 - [x] PV-3200 Infineon Reborn
