@@ -28,6 +28,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **Axpert**
 - [x] MKS IV 5.6K-48V
+- [x] MAX 7200
 
 **Y&H**
 - [x] VM-3500W
