@@ -89,6 +89,8 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] MIN-4.2K
 - [x] 6.2KW Hybrid Solar Inverter
 
+**Voltronics Power**
+- [x] Infini V IV 6kw Hybrid
 
 **Fronus**
 - [x] PV-3200 Infineon Reborn
