@@ -51,8 +51,6 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] SM-3200-24
 
 
-
-
 **PowLand**
 - [X] SMV III 3kW
 - [x] SMH 3K
@@ -87,8 +85,10 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] Phocos Anygrid PSW-H 5 kW
 
 **ECGSOLAX**
+- [x] MIN-3K Hybrid Solar Inverter 3000W 24V
 - [x] MIN-4.2K
 - [x] 6.2KW Hybrid Solar Inverter
+
 
 **Fronus**
 - [x] PV-3200 Infineon Reborn
