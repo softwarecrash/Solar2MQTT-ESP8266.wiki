@@ -97,3 +97,5 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] PV-3200 Infineon Reborn
 
 # RS485
+**MUST**
+- [x] Must PH18-3024, also should work on all pv/ph18 series
