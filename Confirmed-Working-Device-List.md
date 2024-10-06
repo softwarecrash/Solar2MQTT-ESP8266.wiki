@@ -95,4 +95,4 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Fronus**
 - [x] PV-3200 Infineon Reborn
 
-***RS485***
+*RS485*
