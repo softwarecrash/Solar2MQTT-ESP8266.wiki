@@ -1,3 +1,8 @@
+for RS232
 ![image](https://github.com/softwarecrash/Solar2MQTT/assets/17761850/a5abbc2f-4988-4d2f-b01a-547b7f697a10)
 
 Available here for example: https://amzn.eu/d/gwfiia6
+
+
+for RS485
+![370592994-74a6bfcf-5796-4e6e-8a35-d18a5af3e99c](https://github.com/user-attachments/assets/1f0a5b19-7d43-492d-9c36-b5b35a1c6093)
