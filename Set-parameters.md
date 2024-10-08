@@ -44,7 +44,7 @@ If you know your "MQTT topic" and also your "Protocol ID" you can start to send 
 
 The item numbers refer to the numbering of the picture above.
 
-1. Enter `HAS2ML1/DeviceControl/Set\_Command` in the "Publish" area under "Topic". Of course, again, your "MQTT Topic" will not be HAS2ML1", it is just an example.
+1. Enter `HAS2ML1/DeviceControl/Set_Command` in the "Publish" area under "Topic". Of course, again, your "MQTT Topic" will not be HAS2ML1", it is just an example.
 
 2. Mark "raw" so that the message is published unchanged
 
@@ -75,13 +75,13 @@ As an alternative to the [MQTT Explorer](https://mqtt-explorer.com/), you may al
 
 
 1. Type at 
-   `Settings > Device & Services > MQTT > CONFIGURE > Listen to a topic`   --> `HAS2ML1/DeviceControl/Set\_Command\_answer` 
+   `Settings > Device & Services > MQTT > CONFIGURE > Listen to a topic`   --> `HAS2ML1/DeviceControl/Set_Command_answer` 
    where „HAS2ML1“ is to be replaced by your own "MQTT Topic".
 
 2. START LISTENING
 
 3. Type at
-   `Settings > Device & Services > MQTT > CONFIGURE > Publish a packet` -->   `HAS2ML1/DeviceControl/Set\_Command` 
+   `Settings > Device & Services > MQTT > CONFIGURE > Publish a packet` -->   `HAS2ML1/DeviceControl/Set_Command` 
    and of course replace „HAS2ML1“ with your own "MQTT Topic".
 
 4. Enter the message content and send:
@@ -110,7 +110,7 @@ To display the "Set\_Command\_answer" message on the dashboard, a Discovery Mess
 ![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 006](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/dc27839d-4bda-4156-87f4-585ad8692ea0)
 
 
-1. Mark `homeassistant/sensor/HAS2ML1/AC\_in\_rating\_current/config`
+1. Mark `homeassistant/sensor/HAS2ML1/AC_in_rating_current/config`
 
 2. Make sure that you work in the section "Value"
 
@@ -175,7 +175,7 @@ In the next step you publish your new "Discovery Message" so that HomeAssistant 
 
 1. Work inside the "Publish" area
 
-2. `homeassistant/sensor/HAS2ML1/Set\_Command\_answer/config` <-- This is where it should go
+2. `homeassistant/sensor/HAS2ML1/Set_Command_answer/config` <-- This is where it should go
 
 3. "json" (select data format).
 
