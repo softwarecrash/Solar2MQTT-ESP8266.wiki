@@ -26,6 +26,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] Isolar SMR II 3-5.5K
 - [x] Isolar SMH3K
 - [x] Isolar SMH II 2.2Kw
+- [x] Isolar SPH 3k
 
 
 **Axpert**
