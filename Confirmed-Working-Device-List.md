@@ -97,6 +97,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Fronus**
 - [x] PV-3200 Infineon Reborn
 
+**Daxtromn**
+-[x] AGH-6.2KW-PRO
+
 # RS485
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
