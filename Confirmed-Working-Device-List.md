@@ -64,6 +64,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] Hybrid UM-V3 5000 W 48V
 - [x] MF-OME-UM5KV4
 
+**NEXT**
+- [x] NEXT 6.2kW 48V ECO https://github.com/softwarecrash/Solar2MQTT/issues/170
+
 **EDECOA**
 - [x] EM-161A
 - [x] EM-304A
