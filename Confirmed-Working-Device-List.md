@@ -70,7 +70,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **EDECOA**
 - [x] EM-161A
 - [x] EM-304A
-- [x] EM-402A (4.2KVA 24V)
+- [x] EM-402A (4.2KVA 24V) [#96](https://github.com/softwarecrash/Solar2MQTT/issues/96)
 
 **STECA**
 - [x] 48/5000 PLI
