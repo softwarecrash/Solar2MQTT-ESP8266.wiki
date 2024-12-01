@@ -102,7 +102,8 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] PV-3200 Infineon Reborn
 
 **Daxtromn**
--[x] AGH-6.2KW-PRO
+- [x] AGH-6.2KW-PRO
+- [x] AGH-4.2KW-PRO [#177](https://github.com/softwarecrash/Solar2MQTT/issues/177)
 
 # RS485
 **MUST**
