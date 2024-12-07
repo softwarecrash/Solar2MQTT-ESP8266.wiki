@@ -20,6 +20,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **Axioma**
 - [x] ispwm 5000 Hybrid Solar Inverter
+- [x] ismppt bf 3000 [#185](https://github.com/softwarecrash/Solar2MQTT/issues/185#issuecomment-2525221667)
 
 **Isolar**
 - [x] Isolar SMH 3KW
@@ -51,6 +52,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] POW-HVM6.2M-48V-N
 - [x] POW-HVM6.2K-PRO
 - [x] SM-3200-24
+- [x] POW-HVM2H-12V-N (12v clone of POW-HVM3.2H-24V-N) [#187](https://github.com/softwarecrash/Solar2MQTT/issues/187)
 
 
 **PowLand**
@@ -104,6 +106,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Daxtromn**
 - [x] AGH-6.2KW-PRO
 - [x] AGH-4.2KW-PRO [#177](https://github.com/softwarecrash/Solar2MQTT/issues/177)
+
+**Lumentree**
+- [x] Sunt6k [#186](https://github.com/softwarecrash/Solar2MQTT/issues/186)
 
 # RS485
 **MUST**
