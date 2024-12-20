@@ -48,7 +48,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] POW-HVM1.5H-12V
 - [x] POW-HVM4.2M-24V-N
 - [x] POW-HVM3.2H-24V
-- [x] POW-HVM6.2M-48V
+- [x] POW-HVM6.2M-48V [#58](https://github.com/softwarecrash/Solar2MQTT/issues/58)
 - [x] POW-HVM6.2M-48V-N
 - [x] POW-HVM6.2K-PRO
 - [x] SM-3200-24
