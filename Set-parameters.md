@@ -6,7 +6,7 @@ You can set the inverter parameter by set custom commands, get the commands list
 
 The Response of the Set_Command will be sent to `/DeviceControl/Set_Command_answer`
 
-# Control the BMS over webhooks
+# Control over webhooks
 
 you can use the webhook too like:
 
