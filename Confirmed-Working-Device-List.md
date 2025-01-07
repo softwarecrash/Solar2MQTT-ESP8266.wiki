@@ -53,6 +53,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] POW-HVM6.2K-PRO
 - [x] SM-3200-24
 - [x] POW-HVM2H-12V-N (12v clone of POW-HVM3.2H-24V-N) [#187](https://github.com/softwarecrash/Solar2MQTT/issues/187)
+- [x] Powmr hybrid inverter 3.2kw 24v [#199](https://github.com/softwarecrash/Solar2MQTT/issues/199)
 
 
 **PowLand**
@@ -110,9 +111,15 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Lumentree**
 - [x] Sunt6k [#186](https://github.com/softwarecrash/Solar2MQTT/issues/186)
 
+**BestEn**
+- [x] Autonomous-SM-1P 3.2KW/24V [#193](https://github.com/softwarecrash/Solar2MQTT/issues/193)
+
 # RS485
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
 
 **DEYE**
 - [x] SUN-3.6/5/6/7/7.6/8K
+
+**TTNergy**
+- [x] TTNergy Max 11kW Parallel [#194](https://github.com/softwarecrash/Solar2MQTT/issues/194)
