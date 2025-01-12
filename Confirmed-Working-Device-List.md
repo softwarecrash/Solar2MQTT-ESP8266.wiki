@@ -12,6 +12,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] EASUN/REVO VM II (with limitations, sometimes only functional with external power supply) 
 - [x] EASUN IGrid SV II 5K
 - [x] EASUN SMH-II-2.2KW-12V-WIFI
+- [x] EASUN SMW 11KW [#204](https://github.com/softwarecrash/Solar2MQTT/issues/204)
 
 
 **ANERN**
