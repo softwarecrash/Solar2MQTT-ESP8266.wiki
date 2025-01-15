@@ -108,6 +108,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Daxtromn**
 - [x] AGH-6.2KW-PRO
 - [x] AGH-4.2KW-PRO [#177](https://github.com/softwarecrash/Solar2MQTT/issues/177)
+- [x] AOH-3.2KVA [#205](https://github.com/softwarecrash/Solar2MQTT/issues/205)
 
 **Lumentree**
 - [x] Sunt6k [#186](https://github.com/softwarecrash/Solar2MQTT/issues/186)
