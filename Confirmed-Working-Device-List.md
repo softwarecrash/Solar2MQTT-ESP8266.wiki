@@ -116,6 +116,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **BestEn**
 - [x] Autonomous-SM-1P 3.2KW/24V [#193](https://github.com/softwarecrash/Solar2MQTT/issues/193)
 
+**SUMRY**
+- [x] MPS-VIII ECO 6.2KW [#206](https://github.com/softwarecrash/Solar2MQTT/issues/206)
+
 # RS485
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
