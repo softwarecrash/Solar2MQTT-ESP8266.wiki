@@ -124,6 +124,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 # RS485
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
+- [x] PV1800 - PV18-3524 Pro [#210](https://github.com/softwarecrash/Solar2MQTT/issues/210)
 
 **DEYE**
 - [x] SUN-3.6/5/6/7/7.6/8K
