@@ -18,6 +18,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **ANERN**
 - [x] MPPT Solar Inverter EVO Series 2000VA 3200VA
 - [x] ECO-6200
+- [x] AN-SCI-EVO4200
 
 **Axioma**
 - [x] ispwm 5000 Hybrid Solar Inverter
