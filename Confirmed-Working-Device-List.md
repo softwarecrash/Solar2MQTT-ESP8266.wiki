@@ -122,6 +122,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **SUMRY**
 - [x] MPS-VIII ECO 6.2KW [#206](https://github.com/softwarecrash/Solar2MQTT/issues/206)
 
+**TOMMATECH*
+- [x] TT-Mplus 11kw-48v [#216](https://github.com/softwarecrash/Solar2MQTT/issues/216#issuecomment-2646382115)
+
 # RS485
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
