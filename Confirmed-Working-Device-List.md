@@ -68,6 +68,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **MasterPower**
 - [X] Omega UM-V3 3kW 24V
 - [X] Omega UM-v4 3,6KW 24V
+- [x] Omega UM-V5 48V [#217](https://github.com/softwarecrash/Solar2MQTT/issues/217)
 - [x] Hybrid UM-V3 5000 W 48V
 - [x] MF-OME-UM5KV4
 
