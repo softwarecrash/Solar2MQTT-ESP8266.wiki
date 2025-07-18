@@ -131,6 +131,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **TOMMATECH**
 - [x] TT-Mplus 11kw-48v [#216](https://github.com/softwarecrash/Solar2MQTT/issues/216#issuecomment-2646382115)
 
+**Victor**
+- [x] Max-10.2 KW-M [#248](https://github.com/softwarecrash/Solar2MQTT/issues/248)
+
 # RS485 >= V2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
