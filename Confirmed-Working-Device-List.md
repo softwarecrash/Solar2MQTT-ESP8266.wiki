@@ -134,6 +134,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Victor**
 - [x] Max-10.2 KW-M [#248](https://github.com/softwarecrash/Solar2MQTT/issues/248)
 
+**Mexxsun**
+- [x] VP-3000 [#251](https://github.com/softwarecrash/Solar2MQTT/issues/251)
+
 # RS485 >= V2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
