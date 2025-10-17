@@ -137,6 +137,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Mexxsun**
 - [x] VP-3000 [#251](https://github.com/softwarecrash/Solar2MQTT/issues/251)
 
+**Flin Energy**
+- [x] FlinInfini Turbo MPPT 6kW-48V Solar Hybrid Inverter [#257](https://github.com/softwarecrash/Solar2MQTT/issues/257)
+
 # RS485 >= V2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
@@ -145,6 +148,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **DEYE**
 - [x] SUN-3.6/5/6/7/7.6/8K
+- [x] Sun-8K-SG04LP3 [#256](https://github.com/softwarecrash/Solar2MQTT/issues/256)
 
 **TTNergy**
 - [x] TTNergy Max 11kW Parallel [#194](https://github.com/softwarecrash/Solar2MQTT/issues/194)
