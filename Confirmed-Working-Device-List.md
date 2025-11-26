@@ -140,6 +140,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Flin Energy**
 - [x] FlinInfini Turbo MPPT 6kW-48V Solar Hybrid Inverter [#257](https://github.com/softwarecrash/Solar2MQTT/issues/257)
 
+**Yingfa**
+- [x] YINGFA 6.2kW 48V 220V Hybrid Inverter (YF6.2K-LEL-1F) [#263](https://github.com/softwarecrash/Solar2MQTT/issues/263)
+
 # RS485 >= V2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
