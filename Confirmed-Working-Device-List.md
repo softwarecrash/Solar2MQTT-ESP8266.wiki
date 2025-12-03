@@ -127,6 +127,8 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 
 **SUMRY**
 - [x] MPS-VIII ECO 6.2KW [#206](https://github.com/softwarecrash/Solar2MQTT/issues/206)
+- [x] MAX 10.2KW [#267](https://github.com/softwarecrash/Solar2MQTT/issues/267)
+- [x] MPS-VIII ECO 3.6KW [#268](https://github.com/softwarecrash/Solar2MQTT/issues/268)
 
 **TOMMATECH**
 - [x] TT-Mplus 11kw-48v [#216](https://github.com/softwarecrash/Solar2MQTT/issues/216#issuecomment-2646382115)
