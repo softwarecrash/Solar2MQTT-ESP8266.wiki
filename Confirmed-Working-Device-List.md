@@ -54,7 +54,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] POW-HVM3.2H-24V
 - [x] POW-HVM6.2M-48V [#58](https://github.com/softwarecrash/Solar2MQTT/issues/58)
 - [x] POW-HVM6.2M-48V-N
-- [x] POW-HVM6.2K-PRO
+- [x] POW-HVM6.2K-PRO ( Wire hint: [#269](https://github.com/softwarecrash/Solar2MQTT/issues/269) )
 - [x] SM-3200-24
 - [x] POW-HVM2H-12V-N (12v clone of POW-HVM3.2H-24V-N) [#187](https://github.com/softwarecrash/Solar2MQTT/issues/187)
 - [x] Powmr hybrid inverter 3.2kw 24v [#199](https://github.com/softwarecrash/Solar2MQTT/issues/199)
