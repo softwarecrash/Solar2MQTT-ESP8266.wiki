@@ -145,6 +145,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Yingfa**
 - [x] YINGFA 6.2kW 48V 220V Hybrid Inverter (YF6.2K-LEL-1F) [#263](https://github.com/softwarecrash/Solar2MQTT/issues/263)
 
+**ALTEK**
+-[x] Atlas MAX 7.2KW-48V 80A [#271](https://github.com/softwarecrash/Solar2MQTT/issues/271)
+
 # RS485 >= V2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
