@@ -23,6 +23,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **Axioma**
 - [x] ispwm 5000 Hybrid Solar Inverter
 - [x] ismppt bf 3000 [#185](https://github.com/softwarecrash/Solar2MQTT/issues/185#issuecomment-2525221667)
+- [x] ISMPPT BFP 8000 / 11000 [#275](https://github.com/softwarecrash/Solar2MQTT/issues/275)
 
 **Isolar**
 - [x] Isolar SMH 3KW
