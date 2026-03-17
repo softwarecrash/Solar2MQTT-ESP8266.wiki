@@ -66,6 +66,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 - [x] SMH 3K
 - [x] SM-3200-24
 
+**Werchtay**
+- [x] GD3024EMH [#280](https://github.com/softwarecrash/Solar2MQTT/issues/280)
+
 **MasterPower**
 - [X] Omega UM-V3 3kW 24V
 - [X] Omega UM-v4 3,6KW 24V
