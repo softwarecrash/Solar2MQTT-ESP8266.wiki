@@ -153,7 +153,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **ALTEK**
 -[x] Atlas MAX 7.2KW-48V 80A [#271](https://github.com/softwarecrash/Solar2MQTT/issues/271)
 
-# RS485 >= V2.x (actual not compatible with the all-sollutions PCB)
+# RS485 >= V1.2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
 - [x] PV1800 - PV18-3524 Pro [#210](https://github.com/softwarecrash/Solar2MQTT/issues/210)
