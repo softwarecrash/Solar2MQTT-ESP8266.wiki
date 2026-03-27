@@ -7,11 +7,11 @@ Warning: Commands are not checked by Solar2MQTT. Incorrect commands can damage t
 
 ## Call WebSerial
 
-![Aspose Words b10c2ea8-6b76-442b-ba9f-8fb48c37d40a 001](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/106c27f8-ee98-49ba-9476-584aae901283)
+![Aspose Words b10c2ea8-6b76-442b-ba9f-8fb48c37d40a 001](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/106c27f8-ee98-49ba-9476-584aae901283)
 
 ## Function
 
-![Aspose Words b10c2ea8-6b76-442b-ba9f-8fb48c37d40a 002](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/ce9298b7-24c6-4381-9c7f-0dbcd12ff02c)
+![Aspose Words b10c2ea8-6b76-442b-ba9f-8fb48c37d40a 002](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/ce9298b7-24c6-4381-9c7f-0dbcd12ff02c)
 
 The following two commands can be tried if your inverter uses the P18 protocol:
 
