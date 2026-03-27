@@ -1,4 +1,4 @@
-You can set the inverter parameter by set custom commands, get the commands list from the [protocols](https://github.com/softwarecrash/Solar2MQTT/tree/master/Protocol)
+You can set the inverter parameter by set custom commands, get the commands list from the [protocols](https://github.com/softwarecrash/Solar2MQTT-ESP8266/tree/master/Protocol)
 
 `/DeviceControl/Set_Command` you can write all commands listed in the protocol.
 
@@ -19,7 +19,7 @@ you can use the webhook too like:
 
 "Set paramters" is not a menue item of Solar2MQTT. It is a MQTT Adresse's part, which serves to send and receive messages to and from the inverter. You may ask something "Tell the daily production" or you may command something "use Grid only".
 
-Warning: Commands are not checked by Solar2MQTT. Incorrect commands can damage the inverter or whatsoever. Command lists can be found here: <https://github.com/softwarecrash/Solar2MQTT/tree/master/Protocol>
+Warning: Commands are not checked by Solar2MQTT. Incorrect commands can damage the inverter or whatsoever. Command lists can be found here: <https://github.com/softwarecrash/Solar2MQTT-ESP8266/tree/master/Protocol>
 
 Summary: A MQTT message to "Set_Paramters" is evaluated by Solar2MQTT and forwarded to the inverter. The response from the inverter is published by Solar2MQTT as "Set_Command_answer". Read further to understand, what this means.
 
@@ -31,13 +31,13 @@ The following explains how messages "Set\_Paramters" can be sent manually with t
 
 First find out the "MQTT Topic" of Solar2MQTT. It is displayed in the Solar2MQTT menu under "Edit Configuration". The MQTT topic usually matches the "Device Name" with which Solar2MQTT is registered in the WLAN. Here, and in all the following examples, the "MQTT Topic" will be „HAS2ML1“ as an example. „HAS2ML1“ is a just placeholder name. Your Solar2MQTT will have definitely another "MQTT Topic", maybe "Solar1" or something else.
 
-![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 001](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/24118695-6bc5-4809-ae2d-2693ca2e9ecc)
+![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 001](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/24118695-6bc5-4809-ae2d-2693ca2e9ecc)
 
 ## Preparation 02: Read out the protocol ID with the MQTT Explorer
 
 There are various protocols with which inverters receive commands. The most common are the PI30 and P18 protocols. The names may differ, but will be somehow similar. The [MQTT Explorer](https://mqtt-explorer.com/) can be used to display the protocol number.
 
-![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 002](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/2cc8560c-f524-4ce0-8c15-cfed0a5f659f)
+![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 002](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/2cc8560c-f524-4ce0-8c15-cfed0a5f659f)
 
  The MQTT Explorer can be used to read out the "Protocol ID" of the inverter. In this case it is "18". Reminder: „HAS2ML1“ is an example "MQTT topic" used in this explanation. Your „MQTT topic“ will be different, for shure.
 
@@ -45,7 +45,7 @@ There are various protocols with which inverters receive commands. The most comm
 
 If you know your "MQTT topic" and also your "Protocol ID" you can start to send commands to your inverter and receive it's answer.
 
-![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 003](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/55c7c4da-ed27-4075-bba6-65bc1ac954c0)
+![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 003](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/55c7c4da-ed27-4075-bba6-65bc1ac954c0)
 
 The item numbers refer to the numbering of the picture above.
 
@@ -76,7 +76,7 @@ As an alternative to points (1) and (2), the message can also be sent with Solar
 
 As an alternative to the [MQTT Explorer](https://mqtt-explorer.com/), you may also use the HomeAssistant to send and receive messages manually.
 
-![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 004](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/df96e851-c176-4234-bdd8-3ec79098dbfe)
+![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 004](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/df96e851-c176-4234-bdd8-3ec79098dbfe)
 
 
 1. Type at 
@@ -102,7 +102,7 @@ As an alternative to the [MQTT Explorer](https://mqtt-explorer.com/), you may al
 
 This chapter explains how to integrate the "Set\_Command\_answer" response from the inverter into the HomeAssistant’s dashboard. First read some Advance information:
 
-![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 005](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/75bcf7c2-afcb-491a-b9bc-71c707bd49d7)
+![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 005](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/75bcf7c2-afcb-491a-b9bc-71c707bd49d7)
 
 The [MQTT Explorer](https://mqtt-explorer.com/) displays the MQTT topic "HAS2ML1", which is used as an example in these instructions, in two places:
 
@@ -112,7 +112,7 @@ The [MQTT Explorer](https://mqtt-explorer.com/) displays the MQTT topic "HAS2ML1
 
 To display the "Set\_Command\_answer" message on the dashboard, a Discovery Message must be created. To do this, we will fetch a template and modify it.
 
-![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 006](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/dc27839d-4bda-4156-87f4-585ad8692ea0)
+![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 006](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/dc27839d-4bda-4156-87f4-585ad8692ea0)
 
 
 1. Mark `homeassistant/sensor/HAS2ML1/AC_in_rating_current/config`
@@ -176,7 +176,7 @@ Cange it to the following form. This will be your new "Discovery Message".
 
 In the next step you publish your new "Discovery Message" so that HomeAssistant can recognize it. Use the MQTT Explorer.
 
-![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 007](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/65f5b21c-5491-44cd-bfb7-2c196bfd7395)
+![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 007](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/65f5b21c-5491-44cd-bfb7-2c196bfd7395)
 
 1. Work inside the "Publish" area
 
@@ -196,7 +196,7 @@ In the next step you publish your new "Discovery Message" so that HomeAssistant 
    "Developer tools > CHECK CONFIGURATION" and 
    "Developer tools > RESTART > Restart Home Assistant".
 
-![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 008](https://github.com/softwarecrash/Solar2MQTT/assets/44615614/b8cde157-49b5-4fdf-b46d-ae3de9284455)
+![Aspose Words d82af1a1-69df-4f17-9026-c38119402117 008](https://github.com/softwarecrash/Solar2MQTT-ESP8266/assets/44615614/b8cde157-49b5-4fdf-b46d-ae3de9284455)
 
 
 1. "Set\_Command\_answer" should appear in the "Overview" dashboard. 
