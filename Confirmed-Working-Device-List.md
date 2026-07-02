@@ -153,6 +153,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **ALTEK**
 -[x] Atlas MAX 7.2KW-48V 80A [#271](https://github.com/softwarecrash/Solar2MQTT-ESP8266/issues/271)
 
+**SILA**
+-[x] Hybrid Solar Inverter
+
 # RS485 >= V1.2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
