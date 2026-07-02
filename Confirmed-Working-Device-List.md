@@ -154,7 +154,7 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 -[x] Atlas MAX 7.2KW-48V 80A [#271](https://github.com/softwarecrash/Solar2MQTT-ESP8266/issues/271)
 
 **SILA**
--[x] Hybrid Solar Inverter
+-[x] Hybrid Solar Inverter [#291] (https://github.com/softwarecrash/Solar2MQTT-ESP8266/issues/291)
 
 # RS485 >= V1.2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
