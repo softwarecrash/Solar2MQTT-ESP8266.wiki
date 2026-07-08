@@ -156,6 +156,9 @@ Please report working devices [here](https://github.com/softwarecrash/Solar2MQTT
 **SILA**
 -[x] Hybrid Solar Inverter [#291] (https://github.com/softwarecrash/Solar2MQTT-ESP8266/issues/291)
 
+**Sako**
+-[x] Sunon Pro 5.5kW [#292](https://github.com/softwarecrash/Solar2MQTT-ESP8266/issues/292)
+
 # RS485 >= V1.2.x (actual not compatible with the all-sollutions PCB)
 **MUST**
 - [x] Must PH18-3024, also should work on all pv/ph18 series
